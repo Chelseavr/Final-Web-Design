@@ -1,28 +1,6 @@
-import { useState } from "react";
 import { Card } from "@/components/ui/card";
 import { cn } from "@/lib/utils";
-import gk1Image from "@/assets/locations/gk1.jpg";
-import gk2Image from "@/assets/locations/gk2.jpg";
-import gk3Image from "@/assets/locations/gk3.jpg";
-import gaImage from "@/assets/locations/ga.jpg";
-import edelweissImage from "@/assets/locations/edelweiss.jpg";
-import crystalImage from "@/assets/locations/crystal.jpg";
-import jasmineImage from "@/assets/locations/jasmine.jpg";
-import guesthouseImage from "@/assets/locations/guesthouse.jpg";
-import pioneerChapelImage from "@/assets/locations/pioneer-chapel.jpg";
-
-export const locations = [
-  { id: "all", name: "Semua Lokasi", image: null },
-  { id: "gk1", name: "GK1", image: gk1Image },
-  { id: "gk2", name: "GK2", image: gk2Image },
-  { id: "gk3", name: "GK3", image: gk3Image },
-  { id: "ga", name: "GA", image: gaImage },
-  { id: "edelweiss", name: "Asrama Edelweiss", image: edelweissImage },
-  { id: "crystal", name: "Crystal", image: crystalImage },
-  { id: "jasmine", name: "Jasmine", image: jasmineImage },
-  { id: "guesthouse", name: "Guesthouse", image: guesthouseImage },
-  { id: "pioneer-chapel", name: "Pioneer Chapel", image: pioneerChapelImage },
-];
+import { LOCATIONS } from "@/data/locations";
 
 interface LocationFilterProps {
   selectedLocation: string;
@@ -34,7 +12,7 @@ export const LocationFilter = ({ selectedLocation, onLocationChange }: LocationF
     <div className="w-full">
       <h2 className="text-2xl font-bold mb-6 text-foreground">Pilih Lokasi</h2>
       <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-4">
-        {locations.map((location) => (
+        {LOCATIONS.map((location) => (
           <Card
             key={location.id}
             onClick={() => onLocationChange(location.id)}

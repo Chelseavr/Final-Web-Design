@@ -10,7 +10,7 @@ import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
 import { Label } from "@/components/ui/label";
-import { LostItem } from "./ItemCard";
+import { LostItem } from "@/types";
 import { useToast } from "@/hooks/use-toast";
 
 interface ContactModalProps {

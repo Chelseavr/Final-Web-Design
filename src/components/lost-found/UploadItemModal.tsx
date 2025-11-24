@@ -13,7 +13,7 @@ import { Label } from "@/components/ui/label";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
 import { Upload } from "lucide-react";
 import { useToast } from "@/hooks/use-toast";
-import { locations } from "./LocationFilter";
+import { LOCATIONS } from "@/data/locations";
 
 interface UploadItemModalProps {
   isOpen: boolean;
@@ -100,7 +100,7 @@ export const UploadItemModal = ({ isOpen, onClose }: UploadItemModalProps) => {
                 <SelectValue placeholder="Pilih lokasi" />
               </SelectTrigger>
               <SelectContent className="bg-card border-border">
-                {locations.filter(loc => loc.id !== "all").map((loc) => (
+                {LOCATIONS.filter(loc => loc.id !== "all").map((loc) => (
                   <SelectItem key={loc.id} value={loc.id}>
                     {loc.name}
                   </SelectItem>
