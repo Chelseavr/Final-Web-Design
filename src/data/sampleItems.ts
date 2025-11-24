@@ -1,0 +1,58 @@
+import { LostItem } from "@/types";
+
+export const SAMPLE_ITEMS: LostItem[] = [
+  {
+    id: "1",
+    title: "Dompet Kulit Coklat",
+    description: "Dompet kulit coklat dengan kartu identitas di dalamnya",
+    location: "GK1",
+    date: "20 Nov 2025",
+    image: "https://images.unsplash.com/photo-1627123424574-724758594e93?w=400&h=300&fit=crop",
+    status: "found",
+  },
+  {
+    id: "2",
+    title: "iPhone 13 Pro",
+    description: "iPhone 13 Pro warna biru dengan casing hitam",
+    location: "Asrama Edelweiss",
+    date: "19 Nov 2025",
+    image: "https://images.unsplash.com/photo-1632661674596-df8be070a5c5?w=400&h=300&fit=crop",
+    status: "lost",
+  },
+  {
+    id: "3",
+    title: "Kunci Motor Honda",
+    description: "Kunci motor Honda dengan gantungan kunci berwarna merah",
+    location: "GA",
+    date: "18 Nov 2025",
+    image: "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=400&h=300&fit=crop",
+    status: "found",
+  },
+  {
+    id: "4",
+    title: "Laptop ASUS ROG",
+    description: "Laptop gaming ASUS ROG dengan tas laptop hitam",
+    location: "GK2",
+    date: "17 Nov 2025",
+    image: "https://images.unsplash.com/photo-1603302576837-37561b2e2302?w=400&h=300&fit=crop",
+    status: "lost",
+  },
+  {
+    id: "5",
+    title: "Kacamata Hitam",
+    description: "Kacamata hitam Ray-Ban dengan case coklat",
+    location: "Pioneer Chapel",
+    date: "16 Nov 2025",
+    image: "https://images.unsplash.com/photo-1511499767150-a48a237f0083?w=400&h=300&fit=crop",
+    status: "found",
+  },
+  {
+    id: "6",
+    title: "Tas Ransel Nike",
+    description: "Tas ransel Nike warna hitam dengan logo putih",
+    location: "Crystal",
+    date: "15 Nov 2025",
+    image: "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=400&h=300&fit=crop",
+    status: "lost",
+  },
+];

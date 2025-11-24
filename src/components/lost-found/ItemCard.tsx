@@ -1,16 +1,7 @@
 import { MapPin, Calendar } from "lucide-react";
 import { Card } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
-
-export interface LostItem {
-  id: string;
-  title: string;
-  description: string;
-  location: string;
-  date: string;
-  image: string;
-  status: "lost" | "found";
-}
+import { LostItem } from "@/types";
 
 interface ItemCardProps {
   item: LostItem;
